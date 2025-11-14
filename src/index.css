@@ -1,0 +1,23 @@
+/* Reset mínimo para usar Tailwind sin estilos demo de Vite */
+html, body, #root {
+  height: 100%;
+}
+body {
+  margin: 0;
+}
+:root {
+  /* Variables globales (pueden ajustarse a los valores exactos) */
+  --e-global-color-df59d2a: #7d5a5a; /* textos destacados (placeholder) */
+  --e-global-color-0ad4f20: #5c3a3a; /* fondo botones (placeholder) */
+  --section-terapias-bg: #9a7f82;     /* fondo sección terapias (placeholder) */
+  --card-bg: #e9e0d9;                 /* fondo tarjetas (placeholder) */
+}
+
+/* Utilidades mínimas para usar variables con clases semánticas */
+.btn-primary {
+  background-color: var(--e-global-color-0ad4f20);
+  color: #ffffff;
+}
+.text-accent {
+  color: var(--e-global-color-df59d2a);
+}
