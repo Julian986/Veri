@@ -44,7 +44,6 @@ export default function Navbar() {
       <div className="mx-auto max-w-6xl px-4">
         <div className="flex items-center justify-between py-4">
           <a href="#inicio" className="inline-flex items-center gap-3">
-            <div className="h-12 w-12 rounded-md bg-slate-200 ring-1 ring-slate-300" />
             <span className="text-xl font-normal font-['Marcellus'] tracking-wide">Verónica Lucero</span>
           </a>
           <nav className="hidden lg:flex items-center gap-6 text-[15px]">
